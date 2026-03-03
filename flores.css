@@ -1,0 +1,165 @@
+/* IMPORT FONT */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&display=swap');
+
+/* ROOT COLORS (THEME PALETTE) */
+:root {
+    --primary: #0f172a;       /* Deep Navy */
+    --secondary: #1e3a8a;     /* Royal Blue */
+    --accent: #facc15;        /* Gold */
+    --light-bg: #f8fafc;      /* Soft White */
+    --card-bg: #ffffff;
+    --text-dark: #1e293b; }
+
+    /* BODY */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: var(--light-bg);
+    color: var(--text-dark);
+    transition: 0.4s ease;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 50px;
+    background: var(--primary);
+    color: white;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.navbar h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    letter-spacing: 1px;
+    color: var(--accent);
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    margin-left: 25px;
+    font-weight: 400;
+    position: relative;
+    transition: 0.3s;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: var(--accent);
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+
+
+.profile-img {
+    width: 300px !important;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+}/* ===== STUDENT FOLDER CONTENT DESIGN ===== */
+
+.student-folder {
+    max-width: 800px;
+    margin: 60px auto;
+    background: var(--card-bg);
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+}
+
+/* Student Name */
+.student-name {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    color: var(--secondary);
+    margin-bottom: 30px;
+}
+
+/* Profile Image */
+.profile-img {
+    width: 250px;
+    height: auto;
+    display: block;
+    margin: 0 auto 30px auto;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Info Section */
+.student-info h3 {
+    margin-top: 30px;
+    color: var(--secondary);
+}
+
+.student-info ul {
+    padding-left: 20px;
+}
+
+.student-info li {
+    margin-bottom: 10px;
+}
+
+.student-info p {
+    line-height: 1.7;
+}
+
+/* ===== STUDENT FOLDER CONTENT DESIGN ===== */
+
+.student-folder {
+    max-width: 800px;
+    margin: 60px auto;
+    background: var(--card-bg);
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+}
+
+/* Student Name */
+.student-name {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    color: var(--secondary);
+    margin-bottom: 30px;
+}
+
+/* Profile Image */
+.profile-img {
+    width: 250px;
+    height: auto;
+    display: block;
+    margin: 0 auto 30px auto;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Info Section */
+.student-info h3 {
+    margin-top: 30px;
+    color: var(--secondary);
+}
+
+.student-info ul {
+    padding-left: 20px;
+}
+
+.student-info li {
+    margin-bottom: 10px;
+}
+
+.student-info p {
+    line-height: 1.7;
+}
